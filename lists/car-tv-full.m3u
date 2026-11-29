@@ -1151,7 +1151,7 @@ https://live3.tdm.com.mo/ch4/sport_ch4.live/playlist.m3u8
 https://live3.tdm.com.mo/ch3/ch3.live/playlist.m3u8
 #EXTINF:-1 tvg-name="Thrill" group-title="地方台",Thrill
 https://cdn10jtedge.indihometv.com/atm/DASH/thrill/manifest.mpd
-#EXTINF:-1 tvg-name="TTV" group-title="地方台",TTV
+#EXTINF:-1 tvg-name="TTV (Taiwan)" group-title="地方台",TTV (Taiwan)
 http://162.19.247.76:22222/live/taishi/index.m3u8
 #EXTINF:-1 tvg-name="TTV News" group-title="地方台",TTV News
 https://live.wcetv.com/hls/master-ttvnews.m3u8
