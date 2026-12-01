@@ -319,18 +319,12 @@ https://myip.pdtvhd.com/Sports/streams/CCTV5pul.m3u8
 http://198.204.240.250:82/live/cctv6.m3u8
 #EXTINF:-1 tvg-name="CGTN" group-title="国际",CGTN
 https://dai.google.com/linear/hls/event/r4sa-f6GSN2XIvzKv5jVng/master.m3u8
-#EXTINF:-1 tvg-name="CGTN Global Biz" group-title="国际",CGTN Global Biz
-https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
 #EXTINF:-1 tvg-name="CGTN Spanish" group-title="国际",CGTN Spanish
 http://45.165.82.19/test/index.m3u8
 #EXTINF:-1 tvg-name="CGTN Spanish 2" group-title="国际",CGTN Spanish 2
 http://45.186.106.147:8880/play/a06f/index.m3u8
-#EXTINF:-1 tvg-name="China Travel" group-title="地方台",China Travel
-https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
 #EXTINF:-1 tvg-name="CND 中学生频道 2" group-title="地方台",CND 中学生频道 2
 http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
-#EXTINF:-1 tvg-name="Discovering China" group-title="地方台",Discovering China
-https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
 #EXTINF:-1 tvg-name="东莞综合频道 2" group-title="地方台",东莞综合频道 2
 https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
 #EXTINF:-1 tvg-name="Foshan News TV" group-title="地方台",Foshan News TV
@@ -1061,10 +1055,14 @@ https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
 http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8
 #EXTINF:-1 tvg-name="CGNTV Chinese" group-title="地方台",CGNTV Chinese
 https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
+#EXTINF:-1 tvg-name="CGTN Global Biz" group-title="国际",CGTN Global Biz
+https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
 #EXTINF:-1 tvg-name="Channel 8 (Singapore)" group-title="地方台",Channel 8 (Singapore)
 https://cdn.qd.je/163189/ch8
 #EXTINF:-1 tvg-name="Channel U" group-title="地方台",Channel U
 https://cdn.qd.je/163189/chu
+#EXTINF:-1 tvg-name="China Travel" group-title="地方台",China Travel
+https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
 #EXTINF:-1 tvg-name="CreaTV Channel 15" group-title="地方台",CreaTV Channel 15
 https://reflect-creatv.cablecast.tv/live-13/live/live.m3u8
 #EXTINF:-1 tvg-name="CTi Variety" group-title="地方台",CTi Variety
@@ -1081,6 +1079,8 @@ http://nmk.ioapk.com:5050/4gtv-live106/index.m3u8
 https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
 #EXTINF:-1 tvg-name="DHA" group-title="地方台",DHA
 https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
+#EXTINF:-1 tvg-name="Discovering China" group-title="地方台",Discovering China
+https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Channel Southeast Asia" group-title="地方台",Discovery Channel Southeast Asia
 http://antm.dynu.net:14285/rtp/232.84.1.47:8262
 #EXTINF:-1 tvg-name="EBC Financial News" group-title="地方台",EBC Financial News
