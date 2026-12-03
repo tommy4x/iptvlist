@@ -317,8 +317,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 https://myip.pdtvhd.com/Sports/streams/CCTV5pul.m3u8
 #EXTINF:-1 tvg-name="CCTV-6" group-title="地方台",CCTV-6
 http://198.204.240.250:82/live/cctv6.m3u8
-#EXTINF:-1 tvg-name="CGTN" group-title="国际",CGTN
-https://dai.google.com/linear/hls/event/r4sa-f6GSN2XIvzKv5jVng/master.m3u8
 #EXTINF:-1 tvg-name="CGTN Spanish" group-title="国际",CGTN Spanish
 http://45.165.82.19/test/index.m3u8
 #EXTINF:-1 tvg-name="CGTN Spanish 2" group-title="国际",CGTN Spanish 2
@@ -1041,6 +1039,8 @@ http://125.210.152.18:9090/live/HLJWSHD_H265.m3u8
 http://183.207.248.71/gitv/live1/G_HEILONGJIANG/G_HEILONGJIANG
 #EXTINF:-1 tvg-name="黑龙江卫" group-title="地方台",黑龙江卫
 http://183.207.248.71/cntv/live1/HD-2500k-1080P-heilongjiangstv/HD-2500k-1080P-heilongjiangstv
+#EXTINF:-1 tvg-name="CND Film Discovery Channel 2" group-title="地方台",CND Film Discovery Channel 2
+http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="宝贝第一台" group-title="海外中文",宝贝第一台
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 #EXTINF:-1 tvg-name="Beautiful Life TV" group-title="地方台",Beautiful Life TV
@@ -1061,8 +1061,14 @@ https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
 https://cdn.qd.je/163189/ch8
 #EXTINF:-1 tvg-name="Channel U" group-title="地方台",Channel U
 https://cdn.qd.je/163189/chu
+#EXTINF:-1 tvg-name="China en Vivo" group-title="地方台",China en Vivo
+https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8
 #EXTINF:-1 tvg-name="China Travel" group-title="地方台",China Travel
 https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
+#EXTINF:-1 tvg-name="Chine Merveille" group-title="地方台",Chine Merveille
+https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8
+#EXTINF:-1 tvg-name="Close-Up China" group-title="地方台",Close-Up China
+https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8
 #EXTINF:-1 tvg-name="CreaTV Channel 15" group-title="地方台",CreaTV Channel 15
 https://reflect-creatv.cablecast.tv/live-13/live/live.m3u8
 #EXTINF:-1 tvg-name="CTi Variety" group-title="地方台",CTi Variety
@@ -1074,7 +1080,7 @@ http://seb.sason.top/sc/hsxw_fhd.m3u8
 #EXTINF:-1 tvg-name="DaAi 1" group-title="地方台",DaAi 1
 https://pulltv1.wanfudaluye.com/live/tv1.m3u8
 #EXTINF:-1 tvg-name="DaAi 2" group-title="地方台",DaAi 2
-http://nmk.ioapk.com:5050/4gtv-live106/index.m3u8
+https://pulltv2.wanfudaluye.com/live/tv2.m3u8
 #EXTINF:-1 tvg-name="DAAI TV" group-title="地方台",DAAI TV
 https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
 #EXTINF:-1 tvg-name="DHA" group-title="地方台",DHA
@@ -1121,8 +1127,6 @@ https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
 http://103.154.3.101:5001/live/1736.m3u8
 #EXTINF:-1 tvg-name="Mei Ah Movie Channel" group-title="地方台",Mei Ah Movie Channel
 http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8
-#EXTINF:-1 tvg-name="MOMO TV" group-title="地方台",MOMO TV
-http://nmk.ioapk.com:5050/4gtv-live107/index.m3u8
 #EXTINF:-1 tvg-name="NTD TV Asia-Pacific" group-title="地方台",NTD TV Asia-Pacific
 https://live.ntdtv.com/aplive200/playlist.m3u8
 #EXTINF:-1 tvg-name="NTD TV Canada" group-title="地方台",NTD TV Canada
