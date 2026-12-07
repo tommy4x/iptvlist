@@ -117,8 +117,12 @@ http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv
 http://117.156.28.119/270000001111/1110000028/index.m3u8
 #EXTINF:-1 tvg-name="Fengshang Shopping Channel" group-title="地方台",Fengshang Shopping Channel
 http://183.207.248.71/cntv/live1/fengshanggw/fengshanggw
+#EXTINF:-1 tvg-name="Fujian Children's Channel" group-title="地方台",Fujian Children's Channel
+http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
 #EXTINF:-1 tvg-name="Fujian Comprehensive Channel" group-title="地方台",Fujian Comprehensive Channel
 http://120.39.52.202:5140/福建综合
+#EXTINF:-1 tvg-name="Fujian Straits TV" group-title="地方台",Fujian Straits TV
+http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 #EXTINF:-1 tvg-name="Golden Eagle Cartoon" group-title="地方台",Golden Eagle Cartoon
 http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221226303/index.m3u8
 #EXTINF:-1 tvg-name="Guangdong Satellite TV" group-title="地方台",Guangdong Satellite TV
@@ -263,6 +267,8 @@ https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
 http://stream2.xiancity.cn/xatv3/playlist.m3u8
 #EXTINF:-1 tvg-name="Xi'an Silk Road Channel" group-title="地方台",Xi'an Silk Road Channel
 http://stream2.xiancity.cn/xatv5/playlist.m3u8
+#EXTINF:-1 tvg-name="Xiamen Star TV China" group-title="地方台",Xiamen Star TV China
+http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8
 #EXTINF:-1 tvg-name="新疆电视 一套" group-title="地方台",新疆电视 一套
 https://klmysjtzb.rcsxzx.com/hls/klmy2.m3u8
 #EXTINF:-1 tvg-name="新疆电视 二套" group-title="地方台",新疆电视 二套
