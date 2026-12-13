@@ -1,5 +1,5 @@
-更新时间: 2026-12-12 18:03:00
-候选池: 595  稳定: 140
+更新时间: 2026-12-13 17:25:00
+候选池: 595  稳定: 141
 
 [央视] CCTV+ 央视网1	https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
 [央视] CCTV+ 央视网2	https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
@@ -80,6 +80,7 @@
 [地方台] WXTV	https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
 [地方台] Xiamen Star TV China	http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8
 [地方台] Xizang TV Tibetan	https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
+[地方台] Yanbian Cinese Comprehensive Channel	https://srs.iybtv.cn/video/YBTV11/index.m3u8
 [地方台] 上虞1新闻综合	https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
 [地方台] 上虞3新商都	https://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
 [地方台] 上虞經濟文化	https://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
@@ -115,7 +116,6 @@
 [地方台] 白城电视台	https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
 [地方台] 白山新闻综合	https://stream2.jlntv.cn/baishan1/sd/live.m3u8
 [地方台] 福州广播电视台新闻综合频道 (FZTV-1)	http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
-[地方台] 福州广播电视台都市生活频道 (FZTV-3)	http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 [地方台] 福州电视台少儿频道 (FZTV-少儿)	http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
 [地方台] 荣昌综合	http://183.64.181.25:40023/rongchang01.m3u8
 [地方台] 萧山新闻综合	https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
@@ -127,6 +127,7 @@
 [地方台] 通化电视台	http://139.211.217.79:9004/hls/75/index.m3u8
 [地方台] 长春综合	https://stream2.jlntv.cn/jlcc/sd/live.m3u8
 [地方台] 集安综合	https://stream2.jlntv.cn/ja/sd/live.m3u8
+[地方台] 靖江新闻綜合	http://visit.jjbctv.com:1935/live/xwzhmb/playlist.m3u8
 [地方台] 餘姚姚江文化	https://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
 [国际] CCTV-4 亚洲	http://74.91.26.218:82/live/cctv4hd.m3u8
 [国际] CCTV-4 欧洲	https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
