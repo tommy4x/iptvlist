@@ -1,5 +1,5 @@
-更新时间: 2026-12-13 17:25:00
-候选池: 595  稳定: 141
+更新时间: 2026-12-14 18:59:11
+候选池: 595  稳定: 138
 
 [央视] CCTV+ 央视网1	https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
 [央视] CCTV+ 央视网2	https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
@@ -57,9 +57,7 @@
 [地方台] Fujian Straits TV	http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 [地方台] Good 2	https://live.streamingfast.net/osmflivech2.m3u8
 [地方台] Good TV (Taiwan)	https://live.streamingfast.net/osmflivech1.m3u8
-[地方台] Guangdong Satellite TV	https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8
 [地方台] Guangdong TV America	https://h5cul1yar48um3t.wcetv.com/hls/gdtv.m3u8
-[地方台] Hakka TV	https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
 [地方台] Hunan Economy Channel	https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
 [地方台] Hunan Entertainment Channel	http://192.151.150.154/live/hnyl.m3u8
 [地方台] Jingmen Comprehensive News Channel	https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036
@@ -116,6 +114,7 @@
 [地方台] 白城电视台	https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
 [地方台] 白山新闻综合	https://stream2.jlntv.cn/baishan1/sd/live.m3u8
 [地方台] 福州广播电视台新闻综合频道 (FZTV-1)	http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
+[地方台] 福州广播电视台都市生活频道 (FZTV-3)	http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 [地方台] 福州电视台少儿频道 (FZTV-少儿)	http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
 [地方台] 荣昌综合	http://183.64.181.25:40023/rongchang01.m3u8
 [地方台] 萧山新闻综合	https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
@@ -133,5 +132,4 @@
 [国际] CCTV-4 欧洲	https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 [国际] CGTN Global Biz	https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
 [国际] CGTN Spanish	http://45.186.106.147:8880/play/a06f/index.m3u8
-[海外中文] Ando TV 华人	http://play.kankanlive.com/live/1711956137852982.m3u8
 [海外中文] 宝贝第一台	https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
