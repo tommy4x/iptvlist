@@ -12,7 +12,7 @@ http://go.bkpcp.top/mg/bjws
 #EXTINF:-1 tvg-name="Bingtuan Satellite TV" group-title="地方台",Bingtuan Satellite TV
 http://112.25.48.68/live/program/live/btws/1300000/mnf.m3u8
 #EXTINF:-1 tvg-name="BRTV Kaku Childrens Channel" group-title="地方台",BRTV Kaku Childrens Channel
-http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8
+http://221.120.140.115:8000/play/a01f
 #EXTINF:-1 tvg-name="CCTV+ 央视网1" group-title="央视",CCTV+ 央视网1
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="CCTV+ 央视网2" group-title="央视",CCTV+ 央视网2
@@ -315,6 +315,8 @@ http://39.134.115.163:8080/PLTV/88888910/224/3221225703/index.m3u8
 http://123.56.24.28:1935/live/fm1039/96K/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="Beijing Youth Radio" group-title="地方台",Beijing Youth Radio
 http://audiolive.rbc.cn:1935/live/am927/96K/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="BRTV Kaku Childrens Channel 2" group-title="地方台",BRTV Kaku Childrens Channel 2
+http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8
 #EXTINF:-1 tvg-name="CCTV-1" group-title="地方台",CCTV-1
 http://198.204.240.250:82/live/cctv1.m3u8
 #EXTINF:-1 tvg-name="CCTV-1 2" group-title="地方台",CCTV-1 2
@@ -1057,6 +1059,8 @@ https://cdnbarinas.tvzamora.com/cctv/index.m3u8
 https://cdnbarinas.tvzamora.com/cgtn/index.m3u8
 #EXTINF:-1 tvg-name="新疆电视 三套 5" group-title="地方台",新疆电视 三套 5
 http://120.70.60.179:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CGTN" group-title="国际",CGTN
+https://cdn-6.nxplay.com.br/CGTN/index.m3u8
 #EXTINF:-1 tvg-name="宝贝第一台" group-title="海外中文",宝贝第一台
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 #EXTINF:-1 tvg-name="Beautiful Life TV" group-title="地方台",Beautiful Life TV
@@ -1134,7 +1138,7 @@ http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8
 #EXTINF:-1 tvg-name="KIX" group-title="地方台",KIX
 https://freem3u.xyz/api/live/play.m3u8?vid=9901
 #EXTINF:-1 tvg-name="Love Nature" group-title="地方台",Love Nature
-https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8
+https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8
 #EXTINF:-1 tvg-name="Love Nature HD" group-title="地方台",Love Nature HD
 https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
 #EXTINF:-1 tvg-name="Luxe TV" group-title="地方台",Luxe TV
