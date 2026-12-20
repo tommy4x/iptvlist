@@ -1,5 +1,5 @@
-更新时间: 2026-12-19 09:07:03
-候选池: 596  稳定: 123
+更新时间: 2026-12-20 09:17:47
+候选池: 596  稳定: 125
 
 [央视] CCTV+ 央视网1	https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
 [央视] CCTV+ 央视网2	https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
@@ -30,7 +30,6 @@
 [央视付费] CCTV-6 怀旧剧场	http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
 [央视付费] CCTV-6 第一剧场	http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
 [卫视] 康巴卫视	http://110.185.237.164:8888/hls/30/index.m3u8
-[卫视] 江苏新闻综合	https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8
 [卫视] 浙江国际频道	https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
 [卫视] 浙江教科	https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 [卫视] 浙江新闻	https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
@@ -45,6 +44,7 @@
 [地方台] CCTV-6	http://198.204.240.250:82/live/cctv6.m3u8
 [地方台] CGNTV Chinese	https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
 [地方台] CND Film Discovery Channel	http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
+[地方台] CND 中学生频道	http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
 [地方台] China Travel	https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
 [地方台] China en Vivo	https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8
 [地方台] Chine Merveille	https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8
@@ -77,8 +77,7 @@
 [地方台] Xiamen Star TV China	http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8
 [地方台] Xizang TV Tibetan	https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 [地方台] Yanbian Cinese Comprehensive Channel	https://srs.iybtv.cn/video/YBTV11/index.m3u8
-[地方台] Yichang Sanxia General Channel	https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
-[地方台] Yichang Sanxia Travel & Life Channel	https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
+[地方台] 上虞3新商都	https://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
 [地方台] 东莞综合频道	https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
 [地方台] 之江纪录	https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
 [地方台] 兴隆综合	https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
@@ -89,8 +88,10 @@
 [地方台] 哈尔滨电影频道	https://stream.hrbtv.net/yspd/playlist.m3u8
 [地方台] 四平新闻综合	https://stream2.jlntv.cn/sptv/sd/live.m3u8
 [地方台] 四平电视台	http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
+[地方台] 嵊州综合	https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
 [地方台] 广州电视 综合频道	https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 [地方台] 延边新闻综合	https://stream2.jlntv.cn/jlyb/sd/live.m3u8
+[地方台] 新昌休闲影视	https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
 [地方台] 新疆电视 三套	http://218.84.35.38:3000/m3u8/live/tctv-2/index.m3u8
 [地方台] 新疆电视 二套	https://hls.quklive.com/live/play-sh-21.quklive.com/1777511615189085.m3u8?auth_key=2092871636-a39d8614688744d0b170b856b086ba80-0-33900446b83fa0b5befeb6bedbcd51a0
 [地方台] 松原新闻综合	https://stream2.jlntv.cn/sytv/sd/live.m3u8
@@ -114,6 +115,7 @@
 [地方台] 长春综合	https://stream2.jlntv.cn/jlcc/sd/live.m3u8
 [地方台] 集安综合	https://stream2.jlntv.cn/ja/sd/live.m3u8
 [地方台] 靖江新闻綜合	http://visit.jjbctv.com:1935/live/xwzhmb/playlist.m3u8
+[地方台] 餘姚姚江文化	https://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
 [国际] CCTV-4 亚洲	http://74.91.26.218:82/live/cctv4hd.m3u8
 [国际] CCTV-4 欧洲	https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 [国际] CGTN	https://cdn-6.nxplay.com.br/CGTN/index.m3u8
