@@ -1,6 +1,7 @@
-更新时间: 2026-12-24 10:08:13
-候选池: 598  稳定: 130
+更新时间: 2026-12-25 10:13:16
+候选池: 610  稳定: 136
 
+[央视] CCTV+ 央视网1	https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
 [央视] CCTV+ 央视网2	https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
 [央视] CCTV-1 综合	http://74.91.26.218:82/live/cctv1hd.m3u8
 [央视] CCTV-10 科教	http://74.91.26.218:82/live/cctv10hd.m3u8
@@ -28,13 +29,16 @@
 [央视付费] CCTV-5+ 高尔夫网球	http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
 [央视付费] CCTV-6 怀旧剧场	http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
 [央视付费] CCTV-6 第一剧场	http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
+[卫视] 康巴卫视	http://110.185.237.164:8888/hls/30/index.m3u8
 [卫视] 江苏新闻综合	https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8
 [卫视] 浙江国际频道	https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
 [卫视] 浙江教科	https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 [卫视] 浙江新闻	https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
 [卫视] 浙江民生	https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
+[卫视] 浙江经济	https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
 [卫视] 浙江钱江	https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
 [卫视] 湖南卫视	http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+[地方台] Arirang TV	http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 [地方台] Beautiful Life TV	https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
 [地方台] Berita RTM	https://d25tgymtnqzu8s.cloudfront.net/smil:berita/playlist.m3u8?id=5
 [地方台] CCTV-1	https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
@@ -67,7 +71,6 @@
 [地方台] Nei Monggol TV 2 Mongolian Culture Channel	http://play1-qk.nmtv.cn/live/1769652109096027.m3u8
 [地方台] Okey	https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3
 [地方台] Peace TV Chinese	https://dzkyvlfyge.erbvr.com/PeaceTvChinese/index.m3u8
-[地方台] TV BRICS Chinese	https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
 [地方台] TV2 (Malaysia)	https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2
 [地方台] TVBS-Asia	http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 [地方台] WCETV Digital Channel 31.8	https://h5cul1yar48um3t.wcetv.com/hls/wcetv318.m3u8
@@ -75,6 +78,8 @@
 [地方台] Xiamen Star TV China	http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8
 [地方台] Xizang TV Tibetan	https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 [地方台] Yanbian Cinese Comprehensive Channel	https://srs.iybtv.cn/video/YBTV11/index.m3u8
+[地方台] Yichang Sanxia General Channel	https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
+[地方台] Yichang Sanxia Travel & Life Channel	https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 [地方台] 上虞1新闻综合	https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
 [地方台] 上虞3新商都	https://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
 [地方台] 上虞經濟文化	https://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
@@ -105,6 +110,7 @@
 [地方台] 武进生活	https://live.wjyanghu.com/live/CH2.m3u8
 [地方台] 江津新闻综合	http://222.179.155.21:1935/ch1.m3u8
 [地方台] 江津经济生活	http://222.179.155.21:1935/ch0.m3u8
+[地方台] 潮州公共频道	http://113.64.146.48:1688/hls/4/index.m3u8
 [地方台] 白城电视台	https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
 [地方台] 白山新闻综合	https://stream2.jlntv.cn/baishan1/sd/live.m3u8
 [地方台] 福州广播电视台新闻综合频道 (FZTV-1)	http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
