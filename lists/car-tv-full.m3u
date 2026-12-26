@@ -138,7 +138,7 @@ https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 #EXTINF:-1 tvg-name="Guizhou TV" group-title="地方台",Guizhou TV
 https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
 #EXTINF:-1 tvg-name="哈尔滨新闻综合" group-title="地方台",哈尔滨新闻综合
-https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
+http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8
 #EXTINF:-1 tvg-name="哈尔滨电影频道" group-title="地方台",哈尔滨电影频道
 http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
 #EXTINF:-1 tvg-name="Hebi News Channel" group-title="地方台",Hebi News Channel
@@ -279,8 +279,6 @@ https://klmysjtzb.rcsxzx.com/hls/klmy2.m3u8
 http://110.153.180.106:55555/out_3/index.m3u8
 #EXTINF:-1 tvg-name="新疆电视 三套" group-title="地方台",新疆电视 三套
 http://110.153.180.106:55555/out_2/index.m3u8
-#EXTINF:-1 tvg-name="新疆电视 五套" group-title="地方台",新疆电视 五套
-http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="新疆电视 八套" group-title="地方台",新疆电视 八套
 http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
 #EXTINF:-1 tvg-name="西藏电视 中文" group-title="地方台",西藏电视 中文
@@ -331,10 +329,14 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 https://myip.pdtvhd.com/Sports/streams/CCTV5pul.m3u8
 #EXTINF:-1 tvg-name="CCTV-6" group-title="地方台",CCTV-6
 http://198.204.240.250:82/live/cctv6.m3u8
+#EXTINF:-1 tvg-name="CGTN" group-title="国际",CGTN
+https://cdn-6.nxplay.com.br/CGTN/index.m3u8
 #EXTINF:-1 tvg-name="CGTN Spanish" group-title="国际",CGTN Spanish
 http://45.165.82.19/test/index.m3u8
 #EXTINF:-1 tvg-name="CGTN Spanish 2" group-title="国际",CGTN Spanish 2
 http://45.186.106.147:8880/play/a06f/index.m3u8
+#EXTINF:-1 tvg-name="CND Film Discovery Channel 2" group-title="地方台",CND Film Discovery Channel 2
+http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="CND 中学生频道 2" group-title="地方台",CND 中学生频道 2
 http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
 #EXTINF:-1 tvg-name="东莞综合频道 2" group-title="地方台",东莞综合频道 2
@@ -343,6 +345,8 @@ https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
 http://dslive.grtn.cn/fszh/sd/live.m3u8
 #EXTINF:-1 tvg-name="Golden Eagle Cartoon 2" group-title="地方台",Golden Eagle Cartoon 2
 http://1.24.190.98:10080/hls/51/index.m3u8
+#EXTINF:-1 tvg-name="哈尔滨新闻综合 2" group-title="地方台",哈尔滨新闻综合 2
+https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
 #EXTINF:-1 tvg-name="江苏新闻综合" group-title="卫视",江苏新闻综合
 https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8
 #EXTINF:-1 tvg-name="内蒙古卫视" group-title="卫视",内蒙古卫视
@@ -1057,14 +1061,6 @@ http://125.210.152.18:9090/live/HLJWSHD_H265.m3u8
 http://183.207.248.71/gitv/live1/G_HEILONGJIANG/G_HEILONGJIANG
 #EXTINF:-1 tvg-name="黑龙江卫" group-title="地方台",黑龙江卫
 http://183.207.248.71/cntv/live1/HD-2500k-1080P-heilongjiangstv/HD-2500k-1080P-heilongjiangstv
-#EXTINF:-1 tvg-name="CND Film Discovery Channel 2" group-title="地方台",CND Film Discovery Channel 2
-http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="新疆电视 三套 5" group-title="地方台",新疆电视 三套 5
-http://120.70.60.179:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CGTN" group-title="国际",CGTN
-https://cdn-6.nxplay.com.br/CGTN/index.m3u8
-#EXTINF:-1 tvg-name="哈尔滨新闻综合 2" group-title="地方台",哈尔滨新闻综合 2
-http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8
 #EXTINF:-1 tvg-name="Arirang TV" group-title="地方台",Arirang TV
 http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="宝贝第一台" group-title="海外中文",宝贝第一台
@@ -1078,7 +1074,7 @@ http://202.69.67.66:443/webcast/bshdlive-pc/playlist.m3u8
 #EXTINF:-1 tvg-name="CCTV-4 America" group-title="地方台",CCTV-4 America
 https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
 #EXTINF:-1 tvg-name="Celestial Classic Movies" group-title="地方台",Celestial Classic Movies
-http://70.39.201.210/gatt/?id=gat%3A%3Acccm
+http://70.39.201.210/gatt?id=gat%3A%3Acccm
 #EXTINF:-1 tvg-name="Celestial Movies" group-title="地方台",Celestial Movies
 http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8
 #EXTINF:-1 tvg-name="CGNTV Chinese" group-title="地方台",CGNTV Chinese
@@ -1100,7 +1096,7 @@ https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8
 #EXTINF:-1 tvg-name="CreaTV Channel 15" group-title="地方台",CreaTV Channel 15
 https://reflect-creatv.cablecast.tv/live-13/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-name="CTi Entertainment" group-title="地方台",CTi Entertainment
-http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule
+http://70.39.201.210/gatt?id=gat%3A%3Acti-yule
 #EXTINF:-1 tvg-name="CTi Variety" group-title="地方台",CTi Variety
 http://23.237.10.66:16372
 #EXTINF:-1 tvg-name="CTS" group-title="地方台",CTS
@@ -1124,11 +1120,11 @@ http://seb.sason.top/sc/dscjxw_fhd.m3u8
 #EXTINF:-1 tvg-name="EBC Foreign Movie" group-title="地方台",EBC Foreign Movie
 http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="EBC Movie" group-title="地方台",EBC Movie
-http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie
+http://70.39.201.210/gatt?id=gat%3A%3Aebc-movie
 #EXTINF:-1 tvg-name="EBC News" group-title="地方台",EBC News
 http://seb.sason.top/sc/dsxw_fhd.m3u8
 #EXTINF:-1 tvg-name="EBC Variety" group-title="地方台",EBC Variety
-http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro
+http://70.39.201.210/gatt?id=gat%3A%3Aebc-metro
 #EXTINF:-1 tvg-name="FTV (Taiwan)" group-title="地方台",FTV (Taiwan)
 http://seb.sason.top/ptv/ftv.php?id=ms
 #EXTINF:-1 tvg-name="FTV One" group-title="地方台",FTV One
@@ -1162,9 +1158,9 @@ http://103.154.3.101:5001/live/1736.m3u8
 #EXTINF:-1 tvg-name="Mei Ah Movie Channel" group-title="地方台",Mei Ah Movie Channel
 http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8
 #EXTINF:-1 tvg-name="now Baogu Movies" group-title="地方台",now Baogu Movies
-http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y
+http://70.39.201.210/gatt?id=gat%3A%3Anow-baogu-y
 #EXTINF:-1 tvg-name="now Chinese Drama Channel" group-title="地方台",now Chinese Drama Channel
-http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama
+http://70.39.201.210/gatt?id=gat%3A%3Anow-chinese-drama
 #EXTINF:-1 tvg-name="NTD TV Asia-Pacific" group-title="地方台",NTD TV Asia-Pacific
 https://live.ntdtv.com/aplive200/playlist.m3u8
 #EXTINF:-1 tvg-name="NTD TV Canada" group-title="地方台",NTD TV Canada
@@ -1204,17 +1200,17 @@ http://seb.sason.top/sc/tvbsxw_fhd.m3u8
 #EXTINF:-1 tvg-name="TVBS-Asia" group-title="地方台",TVBS-Asia
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 tvg-name="Videoland Drama" group-title="地方台",Videoland Drama
-http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-drama
+http://70.39.201.210/gatt?id=gat%3A%3Avideoland-drama
 #EXTINF:-1 tvg-name="Videoland Max TV" group-title="地方台",Videoland Max TV
-http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-yule
+http://70.39.201.210/gatt?id=gat%3A%3Avideoland-yule
 #EXTINF:-1 tvg-name="Videoland Movie" group-title="地方台",Videoland Movie
-http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie
+http://70.39.201.210/gatt?id=gat%3A%3Avideoland-movie
 #EXTINF:-1 tvg-name="Videoland Sports" group-title="地方台",Videoland Sports
-http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport
+http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport
 #EXTINF:-1 tvg-name="ViuTV" group-title="地方台",ViuTV
 http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 #EXTINF:-1 tvg-name="ViuTVsix" group-title="地方台",ViuTVsix
-http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6
+http://70.39.201.210/gatt?id=gat%3A%3Aviutv6
 #EXTINF:-1 tvg-name="WCETV Digital Channel 31.8" group-title="地方台",WCETV Digital Channel 31.8
 https://h5cul1yar48um3t.wcetv.com/hls/wcetv318.m3u8
 #EXTINF:-1 tvg-name="WXTV" group-title="地方台",WXTV
