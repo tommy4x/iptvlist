@@ -139,6 +139,8 @@ https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
 #EXTINF:-1 tvg-name="哈尔滨新闻综合" group-title="地方台",哈尔滨新闻综合
 http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8
+#EXTINF:-1 tvg-name="Harbin Lifestyle Channel" group-title="地方台",Harbin Lifestyle Channel
+http://livenew.bingchengxinwen.cn/shpd_sd/sd/live.m3u8
 #EXTINF:-1 tvg-name="哈尔滨电影频道" group-title="地方台",哈尔滨电影频道
 http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
 #EXTINF:-1 tvg-name="Hebi News Channel" group-title="地方台",Hebi News Channel
