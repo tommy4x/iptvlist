@@ -7,8 +7,8 @@ https://hplayer1.juyun.tv/camera/154379194.m3u8
 https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
 #EXTINF:-1 tvg-name="北京卫视" group-title="卫视",北京卫视
 http://ivi.bupt.edu.cn/hls/btv1.m3u8
-#EXTINF:-1 tvg-name="北京卫视 HD" group-title="卫视",北京卫视 HD
-http://go.bkpcp.top/mg/bjws
+#EXTINF:-1 tvg-name="Beijing Satellite TV HD" group-title="地方台",Beijing Satellite TV HD
+http://114.239.70.69:5180/TVOD/play/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864KHDR
 #EXTINF:-1 tvg-name="Bingtuan Satellite TV" group-title="地方台",Bingtuan Satellite TV
 http://112.25.48.68/live/program/live/btws/1300000/mnf.m3u8
 #EXTINF:-1 tvg-name="BRTV Kaku Childrens Channel" group-title="地方台",BRTV Kaku Childrens Channel
@@ -319,6 +319,8 @@ http://123.56.24.28:1935/live/fm1039/96K/tzwj_video.m3u8
 http://audiolive.rbc.cn:1935/live/am927/96K/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="BRTV Kaku Childrens Channel 2" group-title="地方台",BRTV Kaku Childrens Channel 2
 http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8
+#EXTINF:-1 tvg-name="BRTV 北京卫视" group-title="地方台",BRTV 北京卫视
+http://go.bkpcp.top/mg/bjws
 #EXTINF:-1 tvg-name="CCTV-1" group-title="地方台",CCTV-1
 http://198.204.240.250:82/live/cctv1.m3u8
 #EXTINF:-1 tvg-name="CCTV-1 2" group-title="地方台",CCTV-1 2
