@@ -91,6 +91,8 @@ http://117.161.133.51:81/gitv_live/G_CETV-2/G_CETV-2.m3u8?p=GITV
 http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="Changsha News Channel" group-title="地方台",Changsha News Channel
 https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo
+#EXTINF:-1 tvg-name="Chaozhou Comprehensive Channel" group-title="地方台",Chaozhou Comprehensive Channel
+http://27.41.251.17:1080/hls/503/index.m3u8
 #EXTINF:-1 tvg-name="潮州公共频道" group-title="地方台",潮州公共频道
 http://113.64.146.48:1688/hls/4/index.m3u8
 #EXTINF:-1 tvg-name="CHC Action" group-title="地方台",CHC Action
@@ -127,6 +129,8 @@ http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
 http://120.39.52.202:5140/福建综合
 #EXTINF:-1 tvg-name="Fujian Straits TV" group-title="地方台",Fujian Straits TV
 http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
+#EXTINF:-1 tvg-name="Global Travel Channel" group-title="地方台",Global Travel Channel
+http://120.76.248.139/live/bfgd/4200000147.m3u8
 #EXTINF:-1 tvg-name="Golden Eagle Cartoon" group-title="地方台",Golden Eagle Cartoon
 http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221226303/index.m3u8
 #EXTINF:-1 tvg-name="Guangdong Satellite TV" group-title="地方台",Guangdong Satellite TV
@@ -1065,6 +1069,10 @@ http://125.210.152.18:9090/live/HLJWSHD_H265.m3u8
 http://183.207.248.71/gitv/live1/G_HEILONGJIANG/G_HEILONGJIANG
 #EXTINF:-1 tvg-name="黑龙江卫" group-title="地方台",黑龙江卫
 http://183.207.248.71/cntv/live1/HD-2500k-1080P-heilongjiangstv/HD-2500k-1080P-heilongjiangstv
+#EXTINF:-1 tvg-name="CHC Home Theater 2" group-title="地方台",CHC Home Theater 2
+http://27.41.251.17:1080/hls/525/index.m3u8
+#EXTINF:-1 tvg-name="CHC Action 2" group-title="地方台",CHC Action 2
+http://27.41.251.17:1080/hls/523/index.m3u8
 #EXTINF:-1 tvg-name="Arirang TV" group-title="地方台",Arirang TV
 http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="宝贝第一台" group-title="海外中文",宝贝第一台
